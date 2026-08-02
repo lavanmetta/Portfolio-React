@@ -1,0 +1,56 @@
+.timeline {
+    padding: 60px 30px;
+    background-color: var(--navy-dark);
+}
+
+.heading-timeline > h2 {
+    color: white;
+    text-align: center;
+    font-size: 3rem;
+    font-family: "Playfair Display", serif;
+    position: relative;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.heading-timeline > h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 3px;
+    background-color: var(--gold);
+}
+
+.main-timeline {
+  padding: 3rem;
+}
+
+@media (max-width: 700px) {
+    .timeline {
+        padding: 20px 10px;
+    }
+
+    .heading-timeline > h2 {
+        font-size: 2rem;
+    }
+
+    .main-timeline {
+        padding: 0px;
+    }
+
+    .jMzAUM {
+        padding: 0rem !important;
+    }
+    .ixcXIk {
+        width: 600px !important;
+        margin: 2rem !important;
+    }
+
+    .hRqfVA {
+        width: 0% !important;
+    }
+
+}

@@ -1,0 +1,204 @@
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--navy-dark);
+    color: white;
+    padding: 60px 30px;
+}
+
+.contact-heading {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.contact-heading > h2 {
+    font-size: 2.2rem;
+    font-family: "Playfair Display", serif;
+    position: relative;
+    padding-bottom: 0.6rem;
+}
+
+.contact-heading > h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    max-width: 1300px;
+    width: 100%;
+}
+
+.name-container {
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   width: max-content;
+}
+
+.social-container {
+   width: 50%;
+}
+
+.name {
+    padding: 10px;
+}
+
+.form-container > h4 {
+    margin: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+ }
+
+.name > h3 {
+   margin: 0px;
+}
+
+.lg {
+    font-size: 30px;
+    padding: 10px;
+    color: var(--gold);
+}
+
+.msg {
+    font-size: 16px;
+    margin: 5px;
+    color: #3ddc84;
+}
+
+.msg-e {
+    font-size: 16px;
+    margin: 5px;
+    color: #ff6b6b;
+}
+
+.lg-h{
+    font-size: 18px;
+    margin: 0px;
+    margin-right: 5px;
+    color: var(--gold);
+}
+.contact-me-container {
+    width: 50%;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    margin: 0rem;
+    padding: 1rem;
+}
+
+.form-container > input {
+   height: 40px;
+   margin: 5px;
+   border-radius: 5px;
+   border: 1px solid var(--navy-lighter);
+   padding-left: 15px;
+   outline: none;
+   background-color: var(--navy-light);
+   color: white;
+}
+.form-container > input::placeholder,
+.form-container > textarea::placeholder {
+   color: var(--text-muted);
+}
+.form-container > textarea {
+    height: 150px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid var(--navy-lighter);
+    outline: none;
+    resize: none;
+    padding: 10px 0 0 15px;
+    background-color: var(--navy-light);
+    color: white;
+}
+.form-container > button {
+    height: 40px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--gold);
+    color: var(--navy-dark);
+    font-weight: 600;
+    cursor: pointer;
+    width: 30%;
+    max-width: 60%;
+    border: 2px solid var(--gold);
+}
+
+.form-container > button:hover {
+    background-color: transparent;
+    color: var(--gold);
+    transition: all 0.3s ease-in-out;
+}
+
+.reach-me {
+    padding: 1rem;
+}
+
+.reach-me > h2 {
+    font-family: "Playfair Display", serif;
+}
+
+.reach-me > p {
+    color: var(--text-muted);
+}
+
+@media (max-width: 768px)  {
+ .contact-heading > h2 {
+    margin: 0px;
+    font-size: 1.7rem;
+ }
+
+ .contact-details {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+ }
+ .social-container {
+    width: 100%;
+ }
+ .contact-me-container {
+    width: 100%;
+ }
+ .form-container > h4 {
+    margin: 5px;
+ }
+ .form-container > button {
+    width: 100%;
+ }
+ .name > h3 {
+    font-size: 1rem;
+ }
+.contact-container {
+    padding: 40px 20px;
+}
+.form-container {
+    padding: 0.3rem;
+}
+.reach-me {
+    padding: 0.3rem;
+}
+.reach-me > p {
+    font-size: 0.9rem;
+    margin: 0px 0px 10px 0px;
+}
+.reach-me > h2 {
+    font-size: 1.2em;
+    margin: 15px 0px 0px 0px;
+}
+}

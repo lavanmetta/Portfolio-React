@@ -1,0 +1,136 @@
+.projects-container {
+  padding: 60px 30px;
+  text-align: -webkit-center;
+  background-color: #ffffff;
+}
+.project-heading {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.project-heading > h2 {
+   font-size: 2.2rem;
+   font-family: "Playfair Display", serif;
+   color: var(--navy);
+   position: relative;
+   padding-bottom: 0.6rem;
+}
+
+.project-heading > h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+}
+
+.project-box {
+  background-color: rgb(255, 255, 255);
+  width: 300px !important;
+  height: 430px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  color: var(--text-dark);
+  border: 2px solid transparent;
+  border-radius: 0.6rem;
+  box-shadow: rgba(10, 26, 60, 0.12) 0px 1px 2px 0px, rgba(10, 26, 60, 0.1) 0px 2px 6px 2px;
+}
+.project-box:hover {
+  border: 2px solid var(--gold);
+}
+
+.project-icon {
+    width: 300px;
+    height: 250px;
+    border-radius: 0.6rem;
+    transform: scale(0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, var(--navy-dark), var(--navy-light));
+}
+
+.project-icon > i {
+    font-size: 70px;
+    color: var(--gold);
+}
+
+.project-box:hover .project-icon {
+ opacity: 0.9;
+}
+
+.project-box > h3 {
+    margin: 0px;
+    padding: 0.4rem;
+    text-align: center;
+    font-size: 18px;
+    color: var(--navy);
+}
+.projects {
+   text-align: center;
+    max-width: 1300px;
+}
+
+.project-box > p {
+    padding: 0 0.6rem 0.6rem 0.6rem;
+    margin: 0px;
+    font-size: 14px;
+    text-align: center;
+    color: var(--text-dark-muted);
+}
+
+.control > i{
+  font-size: 28px;
+  margin: 16px;
+  cursor: pointer;
+  color: var(--navy);
+}
+
+.control {
+  margin: 1rem;
+}
+
+.slick-dots li button:before {
+  color: var(--gold) !important;
+}
+
+@media (max-width: 768px) {
+  .project-heading > h2 {
+    margin: 0px;
+    font-size: 1.7rem;
+  }
+  .project-icon {
+    width: 100%;
+    height: 200px;
+  }
+  .project-box {
+    width: 100% !important;
+    height: 100%;
+    margin-bottom: 10px;
+    margin-top: 10px;
+  }
+  .projects-container {
+    padding: 40px 10px;
+  }
+  .slick-dots, .slick-next, .slick-prev {
+    position: static !important;
+    display: block;
+    padding: 0;
+  }
+  .slick-list {
+    margin: 0 -7px !important;
+  }
+  .slick-next {
+    display: none !important;
+  }
+
+  .slick-slide > div {
+    padding: 0 7px !important;
+  }
+
+}

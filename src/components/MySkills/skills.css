@@ -1,0 +1,120 @@
+.skills-container {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   padding: 60px 30px;
+   background-color: var(--navy-dark);
+}
+
+.skill-heading {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.skill-heading > h2 {
+    color: white;
+    font-size: 2.2rem;
+    font-family: "Playfair Display", serif;
+    position: relative;
+    padding-bottom: 0.6rem;
+}
+
+.skill-heading > h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+}
+
+.skill-logo-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    max-width: 1300px;
+    align-items: center;
+}
+
+.logos-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 50%;
+    margin: 1rem;
+}
+
+.skill-badge {
+   display: flex;
+   align-items: center;
+   gap: 0.5rem;
+   width: fit-content;
+   padding: 0.6rem 1rem;
+   margin: 0.4rem;
+   border-radius: 2rem;
+   border: 1px solid var(--gold);
+   background-color: var(--navy-light);
+   color: white;
+   font-size: 0.95rem;
+   font-weight: 500;
+   cursor: pointer;
+   transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.skill-badge > i {
+   color: var(--gold);
+   font-size: 1.2rem;
+}
+.skill-badge:hover {
+    transform: translateY(-3px);
+    background-color: var(--gold);
+    color: var(--navy-dark);
+}
+.skill-badge:hover > i {
+    color: var(--navy-dark);
+}
+
+.skill-para-container {
+    width: 50%;
+    margin: 1rem;
+}
+.skill-para-container > h2 {
+  color: white;
+  font-size: 1.4rem;
+}
+
+.skill-para-container > p {
+    color: var(--text-muted);
+    text-align: justify;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .skill-logo-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .logos-container {
+        width: 100%;
+        justify-content: center;
+    }
+    .skill-para-container {
+        width: 100%;
+    }
+    .skill-para-container > h2 {
+        font-size: 1.4rem;
+    }
+    .skill-badge {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.8rem;
+    }
+    .skill-para-container > p {
+        font-size: 0.9rem;
+        text-align: justify;
+    }
+}
